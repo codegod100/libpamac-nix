@@ -167,7 +167,6 @@ namespace Pamac {
 			Object(conf_path: conf_path);
 		}
 
-		public string fuck_it { get { return "I AM THE NEW LIBPAMAC"; } }
 
 	construct {
 			//get environment variables

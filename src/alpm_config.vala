@@ -232,7 +232,6 @@ internal class AlpmConfig {
 	}
 
 	public void register_syncdbs (Alpm.Handle handle) {
-        message ("DEBUG: repo_order length: %d\n", this.repo_order.length);
 		foreach (unowned AlpmRepo repo in repo_order) {
 			repo.siglevel = merge_siglevel (siglevel, repo.siglevel, repo.siglevel_mask);
 			unowned Alpm.DB db = handle.register_syncdb (repo.name, repo.siglevel);
